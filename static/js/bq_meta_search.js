@@ -535,8 +535,8 @@ $(document).ready(function () {
 
 let set_filters = function () {
     let query_param_arr = [];
-    let s_select_filters = ['status', 'projectId', 'reference_genome']
-    let m_select_filters = ['program',  'source', 'data_type', 'experimental_strategy']
+    let s_select_filters = ['status', 'projectId', 'reference_genome'];
+    let m_select_filters = ['program',  'source', 'data_type', 'experimental_strategy', 'species'];
     let text_filters = ['friendlyName', 'datasetId', 'tableId', 'description', 'field_name', 'labels'];
     let show_more_filters = ['projectId', 'datasetId', 'tableId', 'description', 'field_name', 'labels'];
     let show_all_filters = false;
